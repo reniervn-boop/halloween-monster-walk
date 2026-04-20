@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Creepster&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #0a0a0f;
+  --color-card: #12121e;
+  --color-orange: #ff6b00;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--color-bg);
+  color: #e5e7eb;
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Leaflet popup overrides */
+.leaflet-popup-content-wrapper {
+  background: #12121e !important;
+  border: 1px solid rgba(255, 107, 0, 0.4) !important;
+  color: #e5e7eb !important;
+  border-radius: 12px !important;
+  box-shadow: 0 0 20px rgba(255, 107, 0, 0.3) !important;
+}
+
+.leaflet-popup-tip {
+  background: #12121e !important;
+}
+
+.leaflet-popup-close-button {
+  color: #9ca3af !important;
+}
+
+/* Animated spiderweb corners */
+.spiderweb-corner::before {
+  content: '🕸️';
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-size: 3rem;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #12121e;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 107, 0, 0.4);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 107, 0, 0.7);
+}
+
+/* Map pin hover */
+.map-pin:hover {
+  transform: scale(1.2);
+}
+
+/* Line clamp */
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
